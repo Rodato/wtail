@@ -1,0 +1,4 @@
+wtail
+*.db
+*.db-*
+*.log
